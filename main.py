@@ -1,0 +1,7 @@
+a=input("Enter 1st number")
+b=input("Enter 2nd number")
+c=input("Enter 3rd number")
+print("THE NUMBERS ARE SWAPED")
+print("1st number is",c)
+print("2nd number is",a)
+print("3rd number is",b)
